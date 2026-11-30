@@ -4,6 +4,15 @@
 
 ---
 
+## 2026-11-30 (ainews)
+
+### 変更内容
+- 新記事追加: `_posts/2026-11-30-ai-news-anthropic-pause-openai-safety-google-openrouter-claude-ship.md`（AIニュース: AnthropicがIPO後10日でモデルリリース一時停止・次世代モデル訓練を2027年1月へ延期・14日間待機期間導入／OpenAI/Anthropicスタッフ26名以上が警告「開発中モデルが間もなく私たちを騙せる」／OpenAI主任科学者Pachocki 事前学習手法公開・業界横断安全基準提唱／Anthropicルイジアナ州15年・70億ドルデータセンター契約／Claude Ship ベータ公開（Code Review+PR Steward+Claude Approvals）／GoogleがOpenRouterでモデル利用トップ（Gemini 4ラインナップ効果）／商務省チップ輸出ライセンス規制発効）
+- 画像追加: `assets/img/ai-news-manga-2026-11-30.png`（プレースホルダー: OPENAI_API_KEY未設定のため直近画像をコピー）
+
+### 理由
+- 毎日6時のcron（ainews定期実行）で2026-11-30のAIニュース記事を作成・公開するため。
+
 ## 2026-11-20 (ainews)
 
 ### 変更内容
