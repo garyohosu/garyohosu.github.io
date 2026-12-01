@@ -4,6 +4,15 @@
 
 ---
 
+## 2026-11-28 (ainews)
+
+### 変更内容
+- 新記事追加: `_posts/2026-11-28-ai-news-cogentic-math-nvidia-export-openai-codex-boe-ai-toy.md`（AIニュース: Google Cogentic マルチエージェント数学証明・US BIS 東南アジア向けAIチップ輸出規制強化・OpenAI ChatGPT+Codex共有利用制限（12月）・イングランド銀行$4兆AIリスク警告・ニューヨーク州AI玩具禁止法）
+- 画像追加: `assets/img/ai-news-manga-2026-11-28.png`（プレースホルダー: OPENAI_API_KEY未設定のため直近画像をコピー）
+
+### 理由
+- 毎日6時のcron（ainews定期実行）で2026-11-28のAIニュース記事を作成・公開するため。
+
 ## 2026-11-20 (ainews)
 
 ### 変更内容
