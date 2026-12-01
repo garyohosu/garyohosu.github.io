@@ -4,6 +4,15 @@
 
 ---
 
+## 2026-11-29 (ainews)
+
+### 変更内容
+- 新記事追加: `_posts/2026-11-29-ai-news-trump-si-deepseek-math-google-spacex-claude-ship.md`（AIニュース: Trump「超知能（SI）」法定用語化命令・Anthropic Claude Ship発表（Code Review + PR Steward + Claude Approvals）・DeepSeekがIMO金メダル数学AI Apache 2.0で無償公開・GoogleがSpaceXから11万枚Nvidia GPU月約1,380億円（$920M）でレンタル・ShellBench安全テストで主要AIモデルの3分の1以上が失敗・Grok CSAM訴訟（Virginia・Oregon）)
+- 画像追加: `assets/img/ai-news-manga-2026-11-29.png`（プレースホルダー: OPENAI_API_KEY未設定のため直近画像をコピー）
+
+### 理由
+- 毎日6時のcron（ainews定期実行）で2026-11-29のAIニュース記事を作成・公開するため。
+
 ## 2026-11-20 (ainews)
 
 ### 変更内容
