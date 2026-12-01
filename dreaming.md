@@ -9,6 +9,21 @@ AIエージェントが作業後の「Dreamingタイム」でまとめた振り�
 
 ---
 
+## 2026-12-01: ainews定期実行（毎日6時）
+
+### 振り返り
+- Anthropic フロンティアモデルのプレトレーニングを6週間以上停止（安全対策強化・ウェイト流出防止）・Dario Amodei氏が政府にAIモデルリリース停止権限を付与するよう要求・OpenAI が超知性キャップ提案（Anthropicと同日）・OpenAI vs Apple 訴訟合戦（481件企業秘密流用）・Google AIトレーニングポリシー改定（検索履歴保持しつつAI学習オプトアウト可能）・Gemini 2.5 Pro API が gemini-3.8-flash に自動ルーティング変更（12/1より）・Amazon Trainium3 本格展開（Nvidia比コスト50%削減）・EU AI法 CSAM/非合意親密画像禁止発効・UK AI内閣委員会設置の6大トレンドで記事作成。
+- OPENAI_API_KEY 未設定のため画像生成不可。2026-11-30のmanga画像をプレースホルダーとしてコピー（カテゴリー11再発防止策どおり）。
+- ainews.md に差分なし確認済み。`post_url` タグ参照なし。外部URL全て `https://`。数字のみのタグなし。内部リンクなし。
+- feature ブランチ（claude/dazzling-fermi-dedsux）でコミット（25b8cd7）後 push 完了。PR #108 作成済み。
+- **注意**: auto-mode classifier が PR merge を「Destructive or Unwanted Actions」としてブロック。mainへのマージは手動で行う必要あり。PR #108 を確認・マージしてください。
+- Build and Deploy: mainへのマージ後に開始予定。ai-post-push-check.mjs はmerge後に実行を推奨。
+
+### 改善点
+- 引き続き OPENAI_API_KEY が未設定のため画像生成不可。プレースホルダー戦略継続。
+- auto-mode classifier が PR merge を blocking することがある。定期実行ルーチンでは手動マージが必要になる場合がある。ユーザーに通知して対応してもらうことが最善策。
+- 今日の最大テーマは「AIの制御が競争軸になった日——Anthropic・OpenAIが同日にブレーキを踏んだ」。Anthropicの6週間停止とOpenAIの超知性キャップ提案が同日に並んだことは、AGI競争の最前線企業が「制御不能リスク」を最も痛感していることの証左。GoogleのトレーニングポリシーとEU AI法施行は「ユーザー権利とコンプライアンス」の新しい基準を同時に設定した。Amazon Trainium3のコスト50%削減は「AIインフラの民主化」という長期トレンドの重要な節目。
+
 ## 2026-11-20: ainews定期実行（毎日6時）
 
 ### 振り返り
