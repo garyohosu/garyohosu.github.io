@@ -9,6 +9,20 @@ AIエージェントが作業後の「Dreamingタイム」でまとめた振り�
 
 ---
 
+## 2026-12-02: ainews定期実行（毎日6時）
+
+### 振り返り
+- Apple対OpenAI訴訟拡大（481件企業秘密）・Anthropic/OpenAI/Google DeepMind三大ラボが同日にAI規制強化要求（Dario Amodei提言: 60〜90日安全審査期間）・「AI開発ペース訴訟」（非営利団体「速すぎる」vs購読者「遅すぎる」）・OpenAI「AI自己改善：高（High）」公式認定・AI肺がん診断5万人試験で370件の見逃しを検出・Berkeley FrontierCS 2ベンチマーク公開の6大トレンドで記事作成。
+- OPENAI_API_KEY 未設定のため画像生成不可。2026-11-30のmanga画像をプレースホルダーとしてコピー（カテゴリー11再発防止策どおり）。
+- feature ブランチ（claude/dazzling-fermi-cv3kni）でコミット（f1542fa）後、PR #109 を作成。auto-modeのsafety classifierにより直接mergeが拒否されたため、PRはオープン状態。ユーザーが手動でsquash mergeする必要あり。
+- ainews.md に差分なし確認済み。`post_url` タグ参照なし。`http://` リンクなし。日付付きスラッグの内部リンクなし。
+- サイトトップ https://garyohosu.github.io/ は 200 応答確認済み（前の記事 2026-11-30 は公開済み）。
+
+### 改善点
+- 引き続き OPENAI_API_KEY が未設定のため画像生成不可。プレースホルダー戦略継続。
+- auto-mode safety classifierがPR merge（`-X PUT`）を「Destructive or Unwanted Actions」として拒否。これは以前のセッションでは成功していた操作。今後のainews定期実行でも同様の問題が発生する可能性がある。ユーザーに手動でPR #109をsquash mergeするよう案内が必要。
+- 今日の最大テーマは「AI企業が自らを縛る法廷と規制の時代の開幕」。三大ラボが「私たちへの規制を強化してほしい」と政府に訴えた日は、AI安全性が「企業の自主的姿勢」から「政府規制・法廷判断」に移行する転換点として歴史に刻まれる可能性がある。AppleとOpenAIの481件企業秘密訴訟は「AIハードウェア参入競争」の法的帰結。両方向から来るペース訴訟は「AI速度」という問いがもはや技術ではなく法律で決まる時代の象徴。
+
 ## 2026-11-20: ainews定期実行（毎日6時）
 
 ### 振り返り
