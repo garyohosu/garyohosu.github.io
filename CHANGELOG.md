@@ -4,6 +4,15 @@
 
 ---
 
+## 2026-12-02 (ainews)
+
+### 変更内容
+- 新記事追加: `_posts/2026-12-02-ai-news-apple-openai-lawsuit-anthropic-slowdown-pacing-ai-regulation.md`（AIニュース: Apple対OpenAI訴訟拡大（481件企業秘密）・Anthropic/OpenAI/Google DeepMind三大ラボが同日にAI規制強化要求・「AI開発ペース訴訟」（速すぎる/遅すぎる両方向）・OpenAI「AI自己改善：高」認定・AI肺がん診断5万人試験・Berkeley FrontierCS 2ベンチマーク公開）
+- 画像追加: `assets/img/ai-news-manga-2026-12-02.png`（プレースホルダー: OPENAI_API_KEY未設定のため直近画像をコピー）
+
+### 理由
+- 毎日6時のcron（ainews定期実行）で2026-12-02のAIニュース記事を作成・公開するため。
+
 ## 2026-11-20 (ainews)
 
 ### 変更内容
