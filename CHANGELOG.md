@@ -4,6 +4,15 @@
 
 ---
 
+## 2026-12-03 (ainews)
+
+### 変更内容
+- 新記事追加: `_posts/2026-12-03-ai-news-anthropic-delay-openai-superintelligence-apple-lawsuit-encryption.md`（AIニュース: Anthropic次世代モデル6週間延期（Dario Amodei「We Must Pace the Frontier, Part 2」5原則規制提案）・OpenAI Altman「超知性上限」提案・Apple対OpenAI営業秘密訴訟とOpenAIの反訴12件・AI暗号化危機とCryptography Incident Review Group結成・OpenAI旧モデル廃止（12/11））
+- 画像追加: `assets/img/ai-news-manga-2026-12-03.png`（プレースホルダー: OPENAI_API_KEY未設定のため2026-11-30画像をコピー）
+
+### 理由
+- 毎日6時のcron（ainews定期実行）で2026-12-03のAIニュース記事を作成・公開するため。
+
 ## 2026-11-20 (ainews)
 
 ### 変更内容
