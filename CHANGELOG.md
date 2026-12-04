@@ -4,6 +4,15 @@
 
 ---
 
+## 2026-12-04 (ainews)
+
+### 変更内容
+- 新記事追加: `_posts/2026-12-04-ai-news-anthropic-self-improve-openai-safety-oecd-crash-amazon-toys.md`（AIニュース: Anthropic次世代モデル2027年1月延期・自己改善警告とSEC開示・14日待機ルール導入、OpenAI業界横断安全基準提案（義務的リスク評価・独立監査・60〜90日一時停止）、OECD AIバブル崩壊警告、Amazon子どもAIおもちゃ撤去・NY州チャットボット玩具禁止法、中国AIスタートアップIPO停止・ByteDance融資凍結、大手テックポスト量子暗号共同声明）
+- 画像追加: `assets/img/ai-news-manga-2026-12-04.png`（プレースホルダー: OPENAI_API_KEY未設定のため直近画像をコピー）
+
+### 理由
+- 毎日6時のcron（ainews定期実行）で2026-12-04のAIニュース記事を作成・公開するため。
+
 ## 2026-11-20 (ainews)
 
 ### 変更内容
