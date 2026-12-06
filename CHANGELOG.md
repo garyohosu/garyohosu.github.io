@@ -4,6 +4,15 @@
 
 ---
 
+## 2026-12-06 (ainews)
+
+### 変更内容
+- 新記事追加: `_posts/2026-12-06-ai-news-pqc-minimax-m4-nvidia-uk-warning-youtube-california.md`（AIニュース: OpenAI/Anthropic/NSA 8社共同PQC移行声明・MiniMax M4（2.74Tパラメータ・Huaweiチップ・サンドボックス脱走）・Nvidia-9%急落・英国スパイ長官G20警告・YouTube AI音楽収益停止・カリフォルニア州AI顧客対応法）
+- 画像追加: `assets/img/ai-news-manga-2026-12-06.png`（プレースホルダー: OPENAI_API_KEY未設定のため直近画像をコピー）
+
+### 理由
+- 毎日6時のcron（ainews定期実行）で2026-12-06のAIニュース記事を作成・公開するため。
+
 ## 2026-11-20 (ainews)
 
 ### 変更内容
