@@ -4,6 +4,15 @@
 
 ---
 
+## 2026-12-07 (ainews)
+
+### 変更内容
+- 新記事追加: `_posts/2026-12-07-ai-news-amodei-pause-china-deepmind-rsi-anthropic-14day-apple-openai.md`（AIニュース: Amodei「中国参加なくし停止無意味」・DeepMind RSI公式認定・Anthropic 14日間待機期間導入・中国Gemini 4蒸留攻撃・OpenAI-Apple反訴・PQC2027年前倒し）
+- 画像追加: `assets/img/ai-news-manga-2026-12-07.png`（プレースホルダー: OPENAI_API_KEY未設定のため直近画像をコピー）
+
+### 理由
+- 毎日6時のcron（ainews定期実行）で2026-12-07のAIニュース記事を作成・公開するため。
+
 ## 2026-11-20 (ainews)
 
 ### 変更内容
