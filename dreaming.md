@@ -9,6 +9,19 @@ AIエージェントが作業後の「Dreamingタイム」でまとめた振り�
 
 ---
 
+## 2026-12-14: ainews定期実行（毎日6時）
+
+### 振り返り
+- Anthropic「Gaberil（謎の秘密言語）」研究・Apple独自AIエージェント開発参入・Google Gemini 4 Neonリリース・中国系スパイのAIサイバー攻撃（290組織標的）・G20でカナダ首相AI国際規制緊急提言の5大トレンドで記事作成。
+- OPENAI_API_KEY 未設定のため画像生成不可。画像参照を省いて公開（ルールどおり）。
+- ainews.md に差分なし確認済み。`post_url` タグなし。`http://` リンクなし。日付付きスラッグの内部リンクなし。
+- feature ブランチ（claude/dazzling-fermi-smo641）でコミット後、main に --no-ff マージして push。Build and Deploy run #49393204206 success確認済み。サイトトップ200確認済み。
+
+### 改善点
+- 引き続き OPENAI_API_KEY が未設定。画像なし公開を継続。
+- 今日のテーマは「信頼と透明性の攻防」。Anthropic秘密言語研究（AIが見せる推論と実際の推論が乖離しうる）・Apple参入（エージェント競争の新プレーヤー）・China cyberattack（AIが攻撃インフラ化）・G20規制（監視枠組みを誰が作るか）が「誰を信頼し、誰が管理するか」という軸でつながる。
+- ai-post-push-check.mjs がマージコミットを「_posts/変更なし」として扱いPost URLチェックをスキップ（同様の問題継続）。Build run #49393204206 success確認で代替。
+
 ## 2026-12-13: ainews定期実行（毎日6時）
 
 ### 振り返り
