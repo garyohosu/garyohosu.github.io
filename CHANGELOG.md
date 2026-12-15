@@ -1,3 +1,10 @@
+## 2026-12-15（ainews）
+### 変更内容
+- 2026-12-15 ainews記事「AIエージェント時代が本格幕開け！Claude Duet世界展開・ChatGPT「dot」全球普及・DeepSeekが猛追」を追加（画像なし・OPENAI_API_KEY未設定のため生成不可）
+
+### 理由
+- 毎日6時の定期ainewsルーティン実行
+
 ## 2026-12-14（ainews）
 ### 変更内容
 - 2026-12-14 ainews記事「AI秘密語・Apple参戦・G20規制——2026年12月14日のAI最前線」を追加（画像なし・OPENAI_API_KEY未設定のため生成不可）
