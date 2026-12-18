@@ -1124,3 +1124,9 @@
 
 ### Reason
 - User requested "investigate X AI buzz in detail and turn it into a blog article". Made it highly relevant to users Claude Code + QandA.md + Hermes workflow. Used x_search for real data.
+
+## 2026-12-18
+### 変更内容
+- ainews定期実行: AIニュース記事（AI支援サイバー攻撃・Google FTC和解・Anthropic融資交渉・ロシア勧誘摘発・OpenAIデバイス延期）を追加。
+### 理由
+- 毎日6時のainews定期実行。OPENAI_API_KEY未設定のため画像参照は省略。
