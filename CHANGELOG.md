@@ -1,3 +1,9 @@
+## 2026-12-20（ainews）
+### 変更内容
+- AIニュース記事（Gemini Live Duplex 1・Google MCP必須化・π1・Gemini Titanium・安全性証言とOpenAI資金調達）を追加。画像は新規生成できないため参照を省略。
+### 理由
+- 定期実行のAIニュース記事公開。OPENAI_API_KEY未設定のため、ルールに従いカバー画像なしで公開。
+
 ## 2026-12-20（note紹介）
 ### 変更内容
 - Museの音声通話と、Windows版MuseでSolidCraftを操作した実践記事の紹介を追加。
