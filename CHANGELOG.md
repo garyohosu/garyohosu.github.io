@@ -1138,3 +1138,9 @@
 
 ### Reason
 - User requested "investigate X AI buzz in detail and turn it into a blog article". Made it highly relevant to users Claude Code + QandA.md + Hermes workflow. Used x_search for real data.
+
+## 2026-12-21
+### 変更内容
+- AIニュース記事（2026-12-21）を追加。画像参照なし。dreaming.md に振り返りを追記。
+### 理由
+- ainews定期実行（毎日6時）。OPENAI_API_KEY未設定のため画像は生成せず、ルールに従い画像参照を省略。
