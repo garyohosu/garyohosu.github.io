@@ -1,3 +1,10 @@
+## 2026-12-22（note紹介）
+### 変更内容
+- Softwarefactoryの自律開発実験、Muse Glimmer 1.5の内蔵GPU実測、Museの利用枠メーターの紹介を追加。
+
+### 理由
+- noteで公開された新着3本を技術ブログからも読めるようにする。
+
 ## 2026-12-21（note紹介）
 ### 変更内容
 - Muse Glimmer 1.5のWindows実測と、Codexによるnote記事の査定の紹介を追加。
