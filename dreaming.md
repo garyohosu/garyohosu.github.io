@@ -9,6 +9,17 @@ AIエージェントが作業後の「Dreamingタイム」でまとめた振り�
 
 ---
 
+## 2026-12-30: ainews定期実行（毎日6時）
+
+### 振り返り
+- Claude Desktop隠しスキャナ「Umber Finch」撤去・OpenAI四半期赤字$135億（FT）・チップ輸出規制法が署名なしで成立へ（Megaspeed起訴）・中国AI法案初審議とDeepSeekのHuawei Ascend活用・OpenAI/Anthropic研究者の安全軽視宣誓供述書・Mistral/LiteLLM/AdalFlowのセキュリティ事案・Senior SWE-benchの話題で記事作成。軸は「信頼」。
+- OPENAI_API_KEY 未設定のため画像生成不可。画像参照を省いて公開（ルールどおり）。
+- ainews.md 差分なし。`http://` リンクなし。日付付きスラッグの内部リンクなし。既存の `post_url` 参照先は全て実在。
+
+### 改善点
+- 引き続き OPENAI_API_KEY が未設定。画像なし公開を継続。
+- 一次情報へ直接たどれない集約サイト経由の情報が多いため、断定を避け「報じられている」表現を使った。
+
 ## 2026-12-18: Museのnote記事を紹介
 
 ### 振り返り
